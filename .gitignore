@@ -8,3 +8,7 @@ leads.db-wal
 
 # macOS metadata
 .DS_Store
+
+# local env + discovery cache
+.venv/
+.discover_cache/
